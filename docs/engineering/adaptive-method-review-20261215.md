@@ -20,3 +20,7 @@ For permitted material changes, inspect actual code, requirements, tests, decisi
 ## Research leads (recheck at adoption)
 - https://csrc.nist.gov/Projects/ssdf
 - https://www.nist.gov/cyberframework
+
+## Preservation, provenance and defensive review (NOT_RUN)
+
+Inventory source attribution, license and documented authorized purpose before any maintenance; distinguish local code from upstream references and unresolved provenance. Review only static documentation, dependency manifests and exposure of sensitive examples. If a fixture is needed, use harmless synthetic data with no real targets, secrets or exploit procedures. A successful build is not proof of safety or authorization. Prefer preserving historical scope or removing unnecessary sensitive details over modernizing functionality. Do not execute third-party offensive software, improve exploitation or add operational steps. [NIST SSDF](https://csrc.nist.gov/Projects/ssdf).
